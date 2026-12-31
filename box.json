@@ -11,7 +11,7 @@
     },
     "bugs":"https://github.com/elpete/redirectBack/issues",
     "slug":"redirectBack",
-    "shortDescription":"Caches the last request in the flash scope to give easy redirects back",
+    "shortDescription":"Use the built-in back() in ColdBox 7.0.0 and later. This module stores the previous request in flash for older versions.",
     "type":"modules",
     "keywords":[
         "svg",
